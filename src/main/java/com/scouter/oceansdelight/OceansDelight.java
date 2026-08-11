@@ -5,14 +5,14 @@ import net.fabricmc.fabric.api.loot.v3.LootTableEvents;
 import net.fabricmc.fabric.api.loot.v3.LootTableSource;
 import com.scouter.oceansdelight.setup.Registration;
 import net.fabricmc.api.ModInitializer;
-import net.minecraft.advancements.predicates.ItemPredicate;
-import net.minecraft.advancements.predicates.entity.EntityEquipmentPredicate;
-import net.minecraft.advancements.predicates.entity.EntityPredicate;
+import net.minecraft.advancements.criterion.ItemPredicate;
+import net.minecraft.advancements.criterion.EntityEquipmentPredicate;
+import net.minecraft.advancements.criterion.EntityPredicate;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
-import net.minecraft.world.entity.EntityTypes;
+import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.storage.loot.LootContext;
 import net.minecraft.world.level.storage.loot.LootPool;
@@ -62,21 +62,21 @@ public class OceansDelight implements ModInitializer {
 
     private static void scavengingLoot(ResourceKey<LootTable> key, LootTable.Builder tableBuilder, LootTableSource source, HolderLookup.Provider registries) {
 
-        if (key == EntityTypes.SQUID.getDefaultLootTable().orElse(null) || key == EntityTypes.GLOW_SQUID.getDefaultLootTable().orElse(null)) {
+        if (key == EntityType.SQUID.getDefaultLootTable().orElse(null) || key == EntityType.GLOW_SQUID.getDefaultLootTable().orElse(null)) {
             tableBuilder.withPool(LootPool.lootPool().add(LootItem.lootTableItem(ODItems.TENTACLES)
                     .when(LootItemEntityPropertyCondition.hasProperties(LootContext.EntityTarget.ATTACKER, EntityPredicate.Builder.entity().equipment(
                             EntityEquipmentPredicate.Builder.equipment().mainhand(ItemPredicate.Builder.item().of(registries.lookupOrThrow(Registries.ITEM), ModTags.Items.KNIVES))
                     )))));
         }
 
-        if (key == EntityTypes.ELDER_GUARDIAN.getDefaultLootTable().orElse(null) ) {
+        if (key == EntityType.ELDER_GUARDIAN.getDefaultLootTable().orElse(null) ) {
             tableBuilder.withPool(LootPool.lootPool().add(LootItem.lootTableItem(ODItems.ELDER_GUARDIAN_SLAB)
                     .when(LootItemEntityPropertyCondition.hasProperties(LootContext.EntityTarget.ATTACKER, EntityPredicate.Builder.entity().equipment(
                             EntityEquipmentPredicate.Builder.equipment().mainhand(ItemPredicate.Builder.item().of(registries.lookupOrThrow(Registries.ITEM), ModTags.Items.KNIVES))
                     )))));
         }
 
-        if (key == EntityTypes.GUARDIAN.getDefaultLootTable().orElse(null) ) {
+        if (key == EntityType.GUARDIAN.getDefaultLootTable().orElse(null) ) {
             tableBuilder.withPool(LootPool.lootPool().add(LootItem.lootTableItem(ODItems.GUARDIAN)));
         }
 

@@ -25,9 +25,9 @@
   "depends": {
     "fabricloader": ">=0.19",
     "fabric-api": "*",
-    "minecraft": "~26.2",
+    "minecraft": "~26.1",
     "java": ">=25",
-    "farmersdelight": ">=26.2-3.6.15"
+    "farmersdelight": ">=26.1-3.6.15"
   },
   "contributors": [
     "Scouter456"
