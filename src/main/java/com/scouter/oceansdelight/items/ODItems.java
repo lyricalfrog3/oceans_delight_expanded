@@ -96,8 +96,6 @@ public class ODItems {
 
     public static final Item SALT = registerItem("salt", new Item.Properties());
 
-    public static final Item SQUID_INK_PASTA = registerItem("squid_ink_pasta", new Item.Properties().craftRemainder(Items.BOWL)
-            .food(ODFoods.SQUID_INK_PASTA, ODFoods.SQUID_INK_PASTA_CONSUMABLE));
 
     public static final Item FISH_AND_CHIPS = registerItem("fish_and_chips", new Item.Properties()
             .food(ODFoods.FISH_AND_CHIPS, ODFoods.FISH_AND_CHIPS_CONSUMABLE));
