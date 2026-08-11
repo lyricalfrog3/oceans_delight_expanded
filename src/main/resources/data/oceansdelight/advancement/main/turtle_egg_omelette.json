@@ -1,0 +1,31 @@
+{
+  "parent": "oceansdelight:main/root",
+  "display": {
+    "icon": {
+      "id": "oceansdelight:turtle_egg_omelette"
+    },
+    "title": {
+      "translate": "advancements.oceansdelight.turtle_egg_omelette.title"
+    },
+    "description": {
+      "translate": "advancements.oceansdelight.turtle_egg_omelette.description"
+    }
+  },
+  "criteria": {
+    "has_turtle_egg_omelette": {
+      "conditions": {
+        "items": [
+          {
+            "items": "oceansdelight:turtle_egg_omelette"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_turtle_egg_omelette"
+    ]
+  ]
+}

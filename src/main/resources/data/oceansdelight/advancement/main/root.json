@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "id": "oceansdelight:bowl_of_guardian_soup"
+    },
+    "title": {
+      "translate": "advancements.oceansdelight.root.title"
+    },
+    "description": {
+      "translate": "advancements.oceansdelight.root.description"
+    },
+    "background": "minecraft:block/dark_prismarine"
+  },
+  "criteria": {
+    "has_tentacles": {
+      "conditions": {
+        "items": [
+          {
+            "items": "oceansdelight:tentacles"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_tentacles"
+    ]
+  ]
+}

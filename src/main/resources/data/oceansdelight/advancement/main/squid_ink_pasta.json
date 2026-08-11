@@ -1,0 +1,31 @@
+{
+  "parent": "oceansdelight:main/root",
+  "display": {
+    "icon": {
+      "id": "oceansdelight:squid_ink_pasta"
+    },
+    "title": {
+      "translate": "advancements.oceansdelight.squid_ink_pasta.title"
+    },
+    "description": {
+      "translate": "advancements.oceansdelight.squid_ink_pasta.description"
+    }
+  },
+  "criteria": {
+    "has_squid_ink_pasta": {
+      "conditions": {
+        "items": [
+          {
+            "items": "oceansdelight:squid_ink_pasta"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_squid_ink_pasta"
+    ]
+  ]
+}
