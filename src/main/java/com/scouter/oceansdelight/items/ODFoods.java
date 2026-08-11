@@ -162,14 +162,6 @@ public class ODFoods {
             .saturationModifier(0.6F)
             .build();
 
-    public static final FoodProperties SQUID_INK_PASTA = new FoodProperties.Builder()
-            .nutrition(8)
-            .saturationModifier(0.7F)
-            .build();
-    public static final Consumable SQUID_INK_PASTA_CONSUMABLE = Consumables.defaultFood()
-            .onConsume(new ApplyStatusEffectsConsumeEffect(new MobEffectInstance(ModEffects.COMFORT, BRIEF_DURATION, 0), 1.0F))
-            .build();
-
     public static final FoodProperties FISH_AND_CHIPS = new FoodProperties.Builder()
             .nutrition(10)
             .saturationModifier(0.8F)

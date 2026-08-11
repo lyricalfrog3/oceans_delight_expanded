@@ -46,7 +46,6 @@ public class ODTabs {
                 entries.accept(ODItems.SEAGRASS_SALAD  );
                 entries.accept(ODItems.DOLPHIN_TREAT  );
                 entries.accept(ODItems.SALT  );
-                entries.accept(ODItems.SQUID_INK_PASTA  );
                 entries.accept(ODItems.FISH_AND_CHIPS  );
                 entries.accept(ODItems.TURTLE_EGG_OMELETTE  );
             })
