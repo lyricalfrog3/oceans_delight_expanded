@@ -5,7 +5,7 @@ A Fabric port of **Ocean's Delight** with extra content, for Minecraft 26.1 and 
 The original mod adds squid tentacles, guardian and elder guardian meals, fugu, cod, sea pickle, kelp and seagrass recipes, prepared with Farmer's Delight's cutting board and cooking pot. This version brings all of that up to the 26.x generation and adds new content on top:
 
 - **Dolphin Treats**: cook cod, wheat and dried kelp into treats, then feed a dolphin to give it Speed and Regeneration
-- **Salt**: boil kelp and seagrass in the cooking pot, then use it in new recipes
+- **Salt**: boil kelp or seagrass in the cooking pot, then use it in new recipes
 - **Fish and Chips**: cod, potato and salt
 - **Turtle Egg Omelette**: turtle egg, egg, tomato and salt
 - **Fishing**: squid tentacles can be caught while fishing
