@@ -5,7 +5,9 @@
       "conditions": {
         "items": [
           {
-            "items": "oceansdelight:guardian_tail"
+            "items": [
+              "oceansdelight:guardian_tail"
+            ]
           }
         ]
       },

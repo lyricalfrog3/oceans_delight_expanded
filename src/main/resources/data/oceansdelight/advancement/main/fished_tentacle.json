@@ -15,7 +15,9 @@
     "fished_tentacle": {
       "conditions": {
         "item": {
-          "items": "oceansdelight:tentacles"
+          "items": [
+            "oceansdelight:tentacles"
+          ]
         }
       },
       "trigger": "minecraft:fishing_rod_hooked"

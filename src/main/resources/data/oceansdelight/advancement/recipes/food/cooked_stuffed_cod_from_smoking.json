@@ -5,7 +5,9 @@
       "conditions": {
         "items": [
           {
-            "items": "oceansdelight:stuffed_cod"
+            "items": [
+              "oceansdelight:stuffed_cod"
+            ]
           }
         ]
       },

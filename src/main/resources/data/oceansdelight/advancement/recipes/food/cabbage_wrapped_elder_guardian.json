@@ -5,7 +5,9 @@
       "conditions": {
         "items": [
           {
-            "items": "oceansdelight:cooked_elder_guardian_slice"
+            "items": [
+              "oceansdelight:cooked_elder_guardian_slice"
+            ]
           }
         ]
       },

@@ -16,7 +16,9 @@
       "conditions": {
         "items": [
           {
-            "items": "oceansdelight:turtle_egg_omelette"
+            "items": [
+              "oceansdelight:turtle_egg_omelette"
+            ]
           }
         ]
       },

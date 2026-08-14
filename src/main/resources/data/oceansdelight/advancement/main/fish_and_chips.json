@@ -16,7 +16,9 @@
       "conditions": {
         "items": [
           {
-            "items": "oceansdelight:fish_and_chips"
+            "items": [
+              "oceansdelight:fish_and_chips"
+            ]
           }
         ]
       },

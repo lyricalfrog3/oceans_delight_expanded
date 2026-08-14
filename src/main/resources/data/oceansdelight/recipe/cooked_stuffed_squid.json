@@ -3,7 +3,9 @@
   "category": "food",
   "cookingtime": 200,
   "experience": 0.35,
-  "ingredient": "oceansdelight:stuffed_squid",
+  "ingredient": {
+    "item": "oceansdelight:stuffed_squid"
+  },
   "result": {
     "count": 1,
     "id": "oceansdelight:cooked_stuffed_squid"

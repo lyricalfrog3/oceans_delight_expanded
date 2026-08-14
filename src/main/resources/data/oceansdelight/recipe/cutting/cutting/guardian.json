@@ -1,7 +1,9 @@
 {
   "type": "farmersdelight:cutting",
   "ingredients": [
-    "oceansdelight:guardian"
+    {
+      "item": "oceansdelight:guardian"
+    }
   ],
   "result": [
     {
@@ -17,5 +19,7 @@
       }
     }
   ],
-  "tool": "#c:tools/knife"
+  "tool": {
+    "tag": "c:tools/knife"
+  }
 }

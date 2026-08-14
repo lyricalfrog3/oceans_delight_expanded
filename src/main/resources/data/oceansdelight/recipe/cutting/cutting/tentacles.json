@@ -1,7 +1,9 @@
 {
   "type": "farmersdelight:cutting",
   "ingredients": [
-    "oceansdelight:tentacles"
+    {
+      "item": "oceansdelight:tentacles"
+    }
   ],
   "result": [
     {
@@ -11,5 +13,7 @@
       }
     }
   ],
-  "tool": "#c:tools/knife"
+  "tool": {
+    "tag": "c:tools/knife"
+  }
 }

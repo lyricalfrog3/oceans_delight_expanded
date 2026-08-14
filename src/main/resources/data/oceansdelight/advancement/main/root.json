@@ -9,7 +9,7 @@
     "description": {
       "translate": "advancements.oceansdelight.root.description"
     },
-    "background": "minecraft:block/dark_prismarine"
+    "background": "minecraft:textures/block/dark_prismarine.png"
   },
   "criteria": {
     "auto": {

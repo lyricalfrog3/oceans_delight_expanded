@@ -5,7 +5,9 @@
       "conditions": {
         "items": [
           {
-            "items": "oceansdelight:tentacle_on_a_stick"
+            "items": [
+              "oceansdelight:tentacle_on_a_stick"
+            ]
           }
         ]
       },
