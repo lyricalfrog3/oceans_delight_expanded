@@ -12,20 +12,14 @@
     "background": "minecraft:block/dark_prismarine"
   },
   "criteria": {
-    "has_tentacles": {
-      "conditions": {
-        "items": [
-          {
-            "items": "oceansdelight:tentacles"
-          }
-        ]
-      },
-      "trigger": "minecraft:inventory_changed"
+    "auto": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {}
     }
   },
   "requirements": [
     [
-      "has_tentacles"
+      "auto"
     ]
   ]
 }
