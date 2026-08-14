@@ -1,0 +1,21 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "minecraft:pufferfish"
+    }
+  ],
+  "result": [
+    {
+      "item": "oceansdelight:fugu_slice",
+      "count": 6
+    },
+    {
+      "item": "minecraft:bone_meal",
+      "count": 1
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/knife"
+  }
+}

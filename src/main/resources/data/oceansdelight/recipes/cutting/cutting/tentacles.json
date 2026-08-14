@@ -1,0 +1,17 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "oceansdelight:tentacles"
+    }
+  ],
+  "result": [
+    {
+      "item": "oceansdelight:cut_tentacles",
+      "count": 3
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/knife"
+  }
+}

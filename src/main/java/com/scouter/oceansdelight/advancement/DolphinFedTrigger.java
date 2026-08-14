@@ -1,30 +1,33 @@
 package com.scouter.oceansdelight.advancement;
 
-import com.mojang.serialization.Codec;
-import com.mojang.serialization.codecs.RecordCodecBuilder;
-import net.minecraft.advancements.predicates.ContextAwarePredicate;
-import net.minecraft.advancements.predicates.entity.EntityPredicate;
-import net.minecraft.advancements.triggers.SimpleCriterionTrigger;
+import com.google.gson.JsonObject;
+import net.minecraft.advancements.critereon.AbstractCriterionTriggerInstance;
+import net.minecraft.advancements.critereon.ContextAwarePredicate;
+import net.minecraft.advancements.critereon.DeserializationContext;
+import net.minecraft.advancements.critereon.SimpleCriterionTrigger;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerPlayer;
 
-import java.util.Optional;
-
 public class DolphinFedTrigger extends SimpleCriterionTrigger<DolphinFedTrigger.TriggerInstance> {
-    @Override
-    public Codec<TriggerInstance> codec() {
-        return TriggerInstance.CODEC;
+    private static final ResourceLocation ID = new ResourceLocation("oceansdelight", "dolphin_fed");
+
+    public ResourceLocation getId() {
+        return ID;
     }
 
     public void trigger(ServerPlayer player) {
         this.trigger(player, TriggerInstance::test);
     }
 
-    public record TriggerInstance(Optional<ContextAwarePredicate> player) implements SimpleInstance {
-        public static final Codec<TriggerInstance> CODEC = RecordCodecBuilder.create(
-                builder -> builder.group(
-                                EntityPredicate.ADVANCEMENT_CODEC.optionalFieldOf("player").forGetter(TriggerInstance::player))
-                        .apply(builder, TriggerInstance::new)
-        );
+    @Override
+    protected TriggerInstance createInstance(JsonObject json, ContextAwarePredicate player, DeserializationContext conditionsParser) {
+        return new TriggerInstance(player);
+    }
+
+    public static class TriggerInstance extends AbstractCriterionTriggerInstance {
+        public TriggerInstance(ContextAwarePredicate player) {
+            super(DolphinFedTrigger.ID, player);
+        }
 
         public boolean test() {
             return true;

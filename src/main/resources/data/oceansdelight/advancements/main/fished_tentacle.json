@@ -1,0 +1,31 @@
+{
+  "parent": "oceansdelight:main/root",
+  "display": {
+    "icon": {
+      "item": "oceansdelight:tentacles"
+    },
+    "title": {
+      "translate": "advancements.oceansdelight.fished_tentacle.title"
+    },
+    "description": {
+      "translate": "advancements.oceansdelight.fished_tentacle.description"
+    }
+  },
+  "criteria": {
+    "fished_tentacle": {
+      "conditions": {
+        "item": {
+          "items": [
+            "oceansdelight:tentacles"
+          ]
+        }
+      },
+      "trigger": "minecraft:fishing_rod_hooked"
+    }
+  },
+  "requirements": [
+    [
+      "fished_tentacle"
+    ]
+  ]
+}

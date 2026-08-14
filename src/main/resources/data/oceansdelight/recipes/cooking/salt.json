@@ -1,0 +1,18 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 0.35,
+  "ingredients": [
+    [
+      {
+        "item": "minecraft:kelp"
+      },
+      {
+        "item": "minecraft:seagrass"
+      }
+    ]
+  ],
+  "recipe_book_tab": "misc",
+  "result": {
+    "item": "oceansdelight:salt"
+  }
+}

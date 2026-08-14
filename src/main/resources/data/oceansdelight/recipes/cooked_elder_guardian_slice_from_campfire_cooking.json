@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "cookingtime": 600,
+  "experience": 0.65,
+  "ingredient": {
+    "item": "oceansdelight:elder_guardian_slice"
+  },
+  "result": "oceansdelight:cooked_elder_guardian_slice"
+}

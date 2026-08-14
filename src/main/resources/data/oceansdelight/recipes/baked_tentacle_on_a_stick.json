@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 0.35,
+  "ingredient": {
+    "item": "oceansdelight:tentacle_on_a_stick"
+  },
+  "result": "oceansdelight:baked_tentacle_on_a_stick"
+}

@@ -2,7 +2,7 @@ package com.scouter.oceansdelight.creativetabs;
 
 import com.scouter.oceansdelight.OceansDelight;
 import com.scouter.oceansdelight.items.ODItems;
-import net.fabricmc.fabric.api.creativetab.v1.FabricCreativeModeTab;
+import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;
@@ -14,7 +14,7 @@ import static com.scouter.oceansdelight.OceansDelight.prefix;
 public class ODTabs {
 
 
-    private static final CreativeModeTab FOODS = FabricCreativeModeTab
+    private static final CreativeModeTab FOODS = FabricItemGroup
             .builder()
             .title(Component.translatable("itemGroup.oceansdelight"))
             .icon(ODItems.GUARDIAN_SOUP::getDefaultInstance)

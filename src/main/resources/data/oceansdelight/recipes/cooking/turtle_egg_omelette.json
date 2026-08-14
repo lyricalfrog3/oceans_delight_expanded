@@ -1,0 +1,22 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 0.35,
+  "ingredients": [
+    {
+      "item": "minecraft:turtle_egg"
+    },
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "item": "farmersdelight:tomato"
+    },
+    {
+      "item": "oceansdelight:salt"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "item": "oceansdelight:turtle_egg_omelette"
+  }
+}

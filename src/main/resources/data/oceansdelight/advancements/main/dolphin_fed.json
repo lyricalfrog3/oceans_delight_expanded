@@ -1,0 +1,25 @@
+{
+  "parent": "oceansdelight:main/root",
+  "display": {
+    "icon": {
+      "item": "oceansdelight:dolphin_treat"
+    },
+    "title": {
+      "translate": "advancements.oceansdelight.dolphin_fed.title"
+    },
+    "description": {
+      "translate": "advancements.oceansdelight.dolphin_fed.description"
+    }
+  },
+  "criteria": {
+    "dolphin_fed": {
+      "conditions": {},
+      "trigger": "oceansdelight:dolphin_fed"
+    }
+  },
+  "requirements": [
+    [
+      "dolphin_fed"
+    ]
+  ]
+}
