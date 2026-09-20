@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "oceansdelight",
+  "version": "${version}",
+  "name": "Ocean's Delight: Expanded",
+  "description": "Ocean's Delight: Expanded adds food based on the creatures in the ocean. An extended, updated Fabric port of Ocean's Delight (MIT) by Scouter456, with new dishes, advancements and fishing content.",
+  "authors": [
+    "lyricalfrog3"
+  ],
+  "contact": {
+    "homepage": "https://github.com/lyricalfrog3/oceans_delight_expanded",
+    "sources": "https://github.com/lyricalfrog3/oceans_delight_expanded"
+  },
+  "license": "MIT",
+  "icon": "assets/oceansdelight/oceans_delight_logo.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.scouter.oceansdelight.OceansDelight"
+    ],
+    "client": [
+      "com.scouter.oceansdelight.setup.ClientSetup"
+    ]
+  },
+  "mixins": [
+    "oceansdelight.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.3",
+    "fabric-api": "*",
+    "minecraft": "=1.21.11",
+    "java": ">=21",
+    "farmersdelight": ">=1.21.11-3.6.16"
+  },
+  "contributors": [
+    "Scouter456"
+  ]
+}

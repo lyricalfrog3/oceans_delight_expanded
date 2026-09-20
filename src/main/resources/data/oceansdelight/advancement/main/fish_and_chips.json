@@ -1,0 +1,33 @@
+{
+  "parent": "oceansdelight:main/root",
+  "display": {
+    "icon": {
+      "id": "oceansdelight:fish_and_chips"
+    },
+    "title": {
+      "translate": "advancements.oceansdelight.fish_and_chips.title"
+    },
+    "description": {
+      "translate": "advancements.oceansdelight.fish_and_chips.description"
+    }
+  },
+  "criteria": {
+    "has_fish_and_chips": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "oceansdelight:fish_and_chips"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_fish_and_chips"
+    ]
+  ]
+}

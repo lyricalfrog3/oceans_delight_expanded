@@ -1,0 +1,12 @@
+# Build artifacts
+build/
+release/
+.gradle/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Runtime
+run/

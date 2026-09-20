@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "id": "oceansdelight:bowl_of_guardian_soup"
+    },
+    "title": {
+      "translate": "advancements.oceansdelight.root.title"
+    },
+    "description": {
+      "translate": "advancements.oceansdelight.root.description"
+    },
+    "background": "minecraft:gui/advancements/backgrounds/stone"
+  },
+  "criteria": {
+    "auto": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {}
+    }
+  },
+  "requirements": [
+    [
+      "auto"
+    ]
+  ]
+}
