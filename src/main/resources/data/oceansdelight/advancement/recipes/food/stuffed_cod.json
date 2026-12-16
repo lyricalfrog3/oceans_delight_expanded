@@ -53,7 +53,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "oceansdelight:stuffed_cod"
+        "recipes": "oceansdelight:stuffed_cod"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

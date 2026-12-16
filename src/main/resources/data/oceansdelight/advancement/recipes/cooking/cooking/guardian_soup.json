@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "oceansdelight:cooking/cooking/guardian_soup"
+        "recipes": "oceansdelight:cooking/cooking/guardian_soup"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

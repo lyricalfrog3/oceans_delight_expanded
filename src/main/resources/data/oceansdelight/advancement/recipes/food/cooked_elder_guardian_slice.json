@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "oceansdelight:cooked_elder_guardian_slice"
+        "recipes": "oceansdelight:cooked_elder_guardian_slice"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

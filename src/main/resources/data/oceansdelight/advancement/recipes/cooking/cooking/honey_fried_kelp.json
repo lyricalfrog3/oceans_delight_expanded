@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "oceansdelight:cooking/cooking/honey_fried_kelp"
+        "recipes": "oceansdelight:cooking/cooking/honey_fried_kelp"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "oceansdelight:cabbage_wrapped_elder_guardian"
+        "recipes": "oceansdelight:cabbage_wrapped_elder_guardian"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

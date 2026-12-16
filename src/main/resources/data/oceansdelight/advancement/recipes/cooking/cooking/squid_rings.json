@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "oceansdelight:cooking/cooking/squid_rings"
+        "recipes": "oceansdelight:cooking/cooking/squid_rings"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

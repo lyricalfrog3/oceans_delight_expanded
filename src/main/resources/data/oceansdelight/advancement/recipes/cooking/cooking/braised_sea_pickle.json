@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "oceansdelight:cooking/cooking/braised_sea_pickle"
+        "recipes": "oceansdelight:cooking/cooking/braised_sea_pickle"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

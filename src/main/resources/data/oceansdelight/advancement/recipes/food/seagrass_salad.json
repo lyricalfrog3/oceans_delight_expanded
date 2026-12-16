@@ -23,7 +23,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "oceansdelight:seagrass_salad"
+        "recipes": "oceansdelight:seagrass_salad"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
