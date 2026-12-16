@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "oceansdelight:tentacle_on_a_stick"
+        "recipes": "oceansdelight:tentacle_on_a_stick"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

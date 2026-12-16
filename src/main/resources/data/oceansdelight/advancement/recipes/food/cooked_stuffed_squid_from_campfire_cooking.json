@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "oceansdelight:cooked_stuffed_squid_from_campfire_cooking"
+        "recipes": "oceansdelight:cooked_stuffed_squid_from_campfire_cooking"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

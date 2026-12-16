@@ -1,6 +1,6 @@
 # Ocean's Delight: Expanded
 
-A Fabric port of **Ocean's Delight** with extra content, for Minecraft 26.2. Ocean's Delight is a Farmer's Delight addon about cooking with the creatures of the ocean.
+A Fabric port of **Ocean's Delight** with extra content, for Minecraft 26.3. Ocean's Delight is a Farmer's Delight addon about cooking with the creatures of the ocean.
 
 The original mod adds squid tentacles, guardian and elder guardian meals, fugu, cod, sea pickle, kelp and seagrass recipes, prepared with Farmer's Delight's cutting board and cooking pot. This version brings all of that to the 26.x generation and adds new content on top:
 
@@ -13,10 +13,10 @@ The original mod adds squid tentacles, guardian and elder guardian meals, fugu, 
 
 ## Requirements
 
-- Minecraft 26.2
-- Fabric Loader 0.19 or newer
-- Fabric API 0.156.0+26.2
-- Farmer's Delight (Refabricated) 26.2-3.6.15 or newer
+- Minecraft 26.3
+- Fabric Loader 0.20 or newer
+- Fabric API 0.169.4+26.3
+- Farmer's Delight (Refabricated) 26.3-3.6.31 or newer
 - Java 25
 
 ## Building
@@ -31,7 +31,7 @@ The mod jar is written to `build/libs/oceansdelight-expanded-<version>.jar`.
 
 ## Branches
 
-- `main`: Minecraft 26.2
+- `main`: Minecraft 26.4
 - `26.1`: Minecraft 26.1 / 26.1.1 / 26.1.2
 - `1.21.1`: Minecraft 1.21 / 1.21.1
 - `1.20.1`: Minecraft 1.20 / 1.20.1

@@ -33,7 +33,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "oceansdelight:stuffed_squid"
+        "recipes": "oceansdelight:stuffed_squid"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "oceansdelight:cooked_guardian_tail_from_smoking"
+        "recipes": "oceansdelight:cooked_guardian_tail_from_smoking"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "oceansdelight:baked_tentacle_on_a_stick_from_smoking"
+        "recipes": "oceansdelight:baked_tentacle_on_a_stick_from_smoking"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
