@@ -54,8 +54,10 @@ public class OceansDelight implements ModInitializer {
     }
 
     public static void registerFishingLoot() {
+        // Only the fish sub-table is replaced: the vanilla root table keeps its junk and
+        // treasure pools (and Luck of the Sea), tentacles simply join the fish roll.
         LootTableEvents.REPLACE.register((key, table, source, registries) -> {
-            if (key.equals(BuiltInLootTables.FISHING)) {
+            if (key.equals(BuiltInLootTables.FISHING_FISH)) {
                 return LootTable.lootTable()
                         .setParamSet(LootContextParamSets.FISHING)
                         .setRandomSequence(key.identifier())
